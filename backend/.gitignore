@@ -1,0 +1,20 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment Variables & API Keys (DO NOT COMMIT)
+.env
+.env.*
+*.env
+
+# Local Storage Databases & Artifacts
+storage/evidence_x.db
+storage/evidence/
+storage/reports/
+storage/thumbnails/
+storage/forensic/
+storage/audit/
+eval_results.json

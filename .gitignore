@@ -1,0 +1,39 @@
+# Runtime evidence and generated forensic output
+storage/evidence/
+storage/thumbnails/
+storage/reports/
+storage/references/
+storage/audit/
+storage/cases/
+storage/results/
+storage/*.db
+storage/*.json
+backend/data/*.db
+
+# Large research corpora, evaluation media, and external model repositories
+research_datasets/
+external/
+sample_data/
+evaluation_dataset/
+assets/dataset/
+
+# Local environments and package/build output
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+
+# Editor and temporary artifacts
+.DS_Store
+Thumbs.db
+scratch/
+scratch_temp.jpg
+temp_c2pa.jpg
+assets - Shortcut.lnk
