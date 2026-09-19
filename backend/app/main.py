@@ -8,7 +8,7 @@ from app.api import auth, evidence, cases, dashboard, ai, reference
 from app.utils.db import db_manager
 
 app = FastAPI(
-    title="EVIDENCE-X API",
+    title="TruthLens API",
     description="AI-Powered Multi-Modal Digital Evidence Forensics & Verification Platform (Smart India Hackathon PS-27)",
     version="1.0.0"
 )
@@ -40,7 +40,7 @@ app.include_router(reference.router)
 def root():
     return {
         "status": "ONLINE",
-        "system": "EVIDENCE-X Digital Forensic Verification Platform",
+        "system": "TruthLens Digital Forensic Verification Platform",
         "tagline": "Verify. Analyze. Preserve. Trust the Evidence.",
         "version": "1.0.0",
         "database": "SQLite (storage/evidence_x.db)",

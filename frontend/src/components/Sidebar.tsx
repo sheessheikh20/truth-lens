@@ -13,20 +13,25 @@ export const Sidebar: React.FC<SidebarProps> = ({
 }) => {
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: 'dashboard' },
-    { id: 'registry', label: 'Evidence', icon: 'inventory_2' },
+    { id: 'registry', label: 'Scan History', icon: 'history' },
     { id: 'cases', label: 'Cases', icon: 'folder_shared' },
   ];
 
   return (
     <aside className="fixed left-0 top-16 h-[calc(100vh-64px)] w-60 glass-panel rounded-none border-y-0 border-l-0 bg-white/70 backdrop-blur-2xl border-r border-white/80 flex flex-col z-40 hidden md:flex font-sans shadow-md">
       {/* Product Title Header */}
-      <div className="p-4 border-b border-slate-200/80 flex items-center gap-3">
+      <button
+        type="button"
+        onClick={() => onSelectTab('landing')}
+        className="w-full p-4 border-b border-slate-200/80 flex items-center gap-3 text-left hover:bg-white/50 transition-colors"
+        aria-label="Go to TruthLens home"
+      >
         <img src="/assets/truthlens-mark.svg" alt="TruthLens logo" className="h-10 w-10" />
         <div>
           <div className="font-extrabold text-base text-[#1E293B]">TruthLens</div>
-          <div className="text-xs text-[#64748B]">Evidence Review</div>
+          <div className="text-xs text-[#64748B]">Deepfake Detection</div>
         </div>
-      </div>
+      </button>
 
       {/* Main Navigation Links */}
       <div className="flex-1 py-5 flex flex-col gap-2.5 px-3">
@@ -58,7 +63,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           className="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold text-sm py-3 rounded-2xl flex items-center justify-center gap-2 shadow-md transition-all transform hover:-translate-y-0.5"
         >
           <span className="material-symbols-outlined text-lg">cloud_upload</span>
-          <span>Upload Evidence</span>
+          <span>Check a file</span>
         </button>
       </div>
     </aside>

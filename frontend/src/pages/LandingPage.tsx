@@ -24,11 +24,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
 
   return (
     <div className="bg-[#EBF4F9] text-[#0F172A] min-h-screen font-sans relative overflow-hidden selection:bg-blue-600 selection:text-white">
-      {/* Floating 3D Spheres in Background */}
-      <div className="absolute top-[8%] left-[6%] w-48 h-48 sphere-3d-white animate-orb-1 pointer-events-none z-0"></div>
-      <div className="absolute top-[5%] right-[8%] w-60 h-60 sphere-3d-white animate-orb-2 pointer-events-none z-0"></div>
-      <div className="absolute bottom-[10%] left-[4%] w-72 h-72 sphere-3d-white animate-orb-3 pointer-events-none z-0"></div>
-      <div className="absolute bottom-[15%] right-[10%] w-52 h-52 sphere-3d-white animate-orb-1 pointer-events-none z-0"></div>
+      <div className="truthlens-atmosphere" aria-hidden="true">
+        <div className="truthlens-lens-core" />
+        <div className="truthlens-lens-ring" />
+        <div className="truthlens-lens-spark" />
+      </div>
 
       {/* Top Navbar */}
       <header className="w-full glass-panel sticky top-0 z-50 rounded-none border-x-0 border-t-0 bg-white/75 backdrop-blur-2xl border-b border-white/90 shadow-xs">
@@ -38,17 +38,17 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
             <span className="font-extrabold text-2xl tracking-tight text-[#0F172A]">TruthLens</span>
           </div>
 
-          <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-[#475569]">
-            <a href="#features" className="hover:text-[#2563EB] transition-colors">Capabilities</a>
-            <a href="#workflow" className="hover:text-[#2563EB] transition-colors">Workflow</a>
-            <a href="#security" className="hover:text-[#2563EB] transition-colors">Chain of Custody</a>
+          <nav className="hidden md:flex items-center gap-8 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#475569]">
+            <a href="#features" className="hover:text-[#2563EB] transition-colors">Signals</a>
+            <a href="#workflow" className="hover:text-[#2563EB] transition-colors">Method</a>
+            <a href="#security" className="hover:text-[#2563EB] transition-colors">Integrity</a>
           </nav>
 
           <button
               onClick={onStartDemo}
               className="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-extrabold text-sm px-6 py-2.5 rounded-2xl shadow-md transition-all transform hover:-translate-y-0.5"
             >
-              Launch Evidence Review
+              Check media
             </button>
         </div>
       </header>
@@ -58,15 +58,15 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
         <div className="lg:col-span-7 space-y-6 text-left">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 neu-pill text-xs font-bold text-[#2563EB] shadow-xs">
             <span className="w-2.5 h-2.5 rounded-full bg-[#2563EB] animate-pulse"></span>
-            <span>SIH PS-27 Digital Evidence Verification Platform</span>
+            <span>SIH PS-27 Media Authenticity Platform</span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl font-extrabold text-[#0F172A] tracking-tight leading-[1.15]">
-            Next-Gen Digital Evidence <span className="shimmer-text-cyan">Verification Platform</span>
+          <h1 className="text-5xl sm:text-7xl font-extrabold text-[#0F172A] tracking-[-0.065em] leading-[0.94]">
+            See what is <span className="shimmer-text-cyan">real.</span>
           </h1>
 
           <p className="text-lg text-[#475569] max-w-xl leading-relaxed font-medium">
-            TruthLens combines multi-modal signal analysis, physical forensic signals, and SHA-256 cryptographic verification to deliver clear, court-admissible evidence reports.
+            TruthLens checks images, videos, and audio for manipulation, deepfake patterns, and tampering signals—then explains what it found.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
@@ -74,7 +74,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
               onClick={onStartDemo}
               className="w-full sm:w-auto bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 text-white font-extrabold text-base px-8 py-4 rounded-2xl shadow-lg transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3"
             >
-              <span>Launch Evidence Review</span>
+              <span>Check a media file</span>
               <span className="material-symbols-outlined text-xl">arrow_forward</span>
             </button>
             <button
@@ -88,12 +88,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
 
         {/* CONTINUOUS 3D Floating Neumorphic + Glassmorphic Card Container */}
         <div
-          className="lg:col-span-5 relative perspective-1000"
+          className="lg:col-span-5 relative perspective-1000 lg:pl-20"
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
         >
+          <div className="truthlens-orbital-iris" aria-hidden="true" />
           <div
-            className={`glass-panel p-7 space-y-6 text-[#0F172A] transition-transform duration-300 ease-out border border-white ${
+            className={`glass-panel relative z-10 p-7 space-y-6 text-[#0F172A] transition-transform duration-300 ease-out border border-white ${
               !isHovered ? 'animate-3d-continuous' : ''
             }`}
             style={
@@ -107,7 +108,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
             {/* Neumorphic Search Bar */}
             <div className="neu-inset px-4 py-2.5 flex items-center gap-3">
               <span className="material-symbols-outlined text-slate-400 text-lg">search</span>
-              <span className="text-xs font-medium text-slate-400 font-mono-data">Search evidence file or hash...</span>
+              <span className="text-xs font-medium text-slate-400 font-mono-data">Inspect media signal profile...</span>
             </div>
 
             {/* Mockup Header */}
@@ -149,7 +150,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
                 <div className="h-10 bg-slate-200/60 rounded-full relative overflow-hidden flex items-end">
                   <div className="w-full h-[85%] bg-cyan-500 rounded-full"></div>
                 </div>
-                <div className="text-[10px] font-bold text-[#475569]">ViT</div>
+                <div className="text-[10px] font-bold text-[#475569]">ViT-B/16</div>
               </div>
               <div className="neu-inset p-2.5 text-center space-y-1">
                 <div className="h-10 bg-slate-200/60 rounded-full relative overflow-hidden flex items-end">
@@ -198,8 +199,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
       {/* 4-Step Interactive Workflow */}
       <section id="workflow" className="max-w-7xl mx-auto px-6 py-16 relative z-10">
         <div className="text-center mb-12 space-y-2">
-          <h2 className="text-3xl font-extrabold text-[#0F172A] tracking-tight">Streamlined Evidence Review</h2>
-          <p className="text-base text-[#475569] max-w-xl mx-auto font-medium">From raw upload to court-admissible PDF in seconds</p>
+          <h2 className="text-3xl font-extrabold text-[#0F172A] tracking-tight">A clear authenticity check</h2>
+          <p className="text-base text-[#475569] max-w-xl mx-auto font-medium">From media upload to a manipulation-risk result in seconds</p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -218,7 +219,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
           <div className="neu-card neu-card-hover p-6 rounded-3xl space-y-3">
             <div className="w-12 h-12 rounded-2xl bg-indigo-100 text-[#4F46E5] font-bold flex items-center justify-center text-xl shadow-xs">3</div>
             <h3 className="font-extrabold text-lg text-[#0F172A]">Analyze</h3>
-            <p className="text-sm text-[#475569]">Multi-modal AI probability, ELA, FFT, and physical signal checks.</p>
+            <p className="text-sm text-[#475569]">Multi-modal pattern scoring, ELA, FFT, and physical signal checks.</p>
           </div>
 
           <div className="neu-card neu-card-hover p-6 rounded-3xl space-y-3">
@@ -272,7 +273,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
       {/* Footer */}
       <footer className="neu-card border-x-0 border-b-0 rounded-none bg-white/60 backdrop-blur-2xl py-8 text-center text-sm text-[#475569] space-y-2 relative z-10 border-t border-white">
         <div className="font-extrabold text-base text-[#0F172A]">TruthLens</div>
-        <div>Digital Evidence Review Platform • Smart India Hackathon (SIH PS-27)</div>
+        <div>Deepfake & media-tampering detection • Smart India Hackathon (SIH PS-27)</div>
       </footer>
     </div>
   );

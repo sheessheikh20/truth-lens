@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       {/* Brand & System Status */}
       <div className="flex items-center gap-5">
         <button 
-          onClick={() => onSelectTab('dashboard')}
+          onClick={() => onSelectTab('landing')}
           className="font-extrabold text-2xl tracking-tight text-[#0F172A] flex items-center gap-2.5 hover:opacity-90 transition-opacity"
         >
           <img src="/assets/truthlens-mark.svg" alt="" className="h-10 w-10" />
@@ -58,7 +58,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           type="text"
           value={searchQuery}
           onChange={handleSearchChange}
-          placeholder="Search evidence files..."
+          placeholder="Search checked files..."
           className="w-full bg-transparent border-none text-[#0F172A] font-sans text-sm focus:outline-none placeholder-[#64748B] h-full"
         />
       </div>
@@ -76,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
           <div className="hidden sm:flex flex-col text-left">
             <span className="font-extrabold text-xs text-[#0F172A] leading-tight">{user?.name || 'Investigator'}</span>
-            <span className="text-[11px] text-[#64748B]">Digital Evidence Review</span>
+            <span className="text-[11px] text-[#64748B]">Deepfake Detection</span>
           </div>
         </div>
       </div>

@@ -49,8 +49,8 @@ export const EvidenceRegistryPage: React.FC<EvidenceRegistryPageProps> = ({
       {/* Header Bar */}
       <div className="neu-card p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h1 className="text-2xl font-extrabold tracking-tight text-[#0F172A]">Evidence Registry</h1>
-          <p className="text-sm text-[#475569] mt-0.5 font-medium">Ingested evidence records and forensic review files</p>
+          <h1 className="text-2xl font-extrabold tracking-tight text-[#0F172A]">Scan History</h1>
+          <p className="text-sm text-[#475569] mt-0.5 font-medium">Media files checked for manipulation, deepfake indicators, and tampering</p>
         </div>
 
         <button
@@ -58,7 +58,7 @@ export const EvidenceRegistryPage: React.FC<EvidenceRegistryPageProps> = ({
           className="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-extrabold text-sm px-5 py-2.5 rounded-2xl flex items-center gap-2 shadow-md transition-all transform hover:-translate-y-0.5"
         >
           <span className="material-symbols-outlined text-lg">add</span>
-          <span>Upload Evidence</span>
+          <span>Check a file</span>
         </button>
       </div>
 
@@ -70,7 +70,7 @@ export const EvidenceRegistryPage: React.FC<EvidenceRegistryPageProps> = ({
             type="text"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            placeholder="Search evidence files..."
+            placeholder="Search checked files..."
             className="w-full bg-transparent border-none text-[#0F172A] font-sans text-sm focus:outline-none placeholder-[#64748B]"
           />
         </div>
@@ -96,9 +96,9 @@ export const EvidenceRegistryPage: React.FC<EvidenceRegistryPageProps> = ({
       {/* Evidence Table */}
       <div className="neu-card p-6 space-y-4">
         {loading ? (
-          <div className="py-16 text-center text-sm font-semibold text-[#475569]">Loading evidence records...</div>
+          <div className="py-16 text-center text-sm font-semibold text-[#475569]">Loading checked files...</div>
         ) : filteredList.length === 0 ? (
-          <div className="py-16 text-center text-sm font-semibold text-[#475569]">No evidence records found.</div>
+          <div className="py-16 text-center text-sm font-semibold text-[#475569]">No checked files found.</div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">

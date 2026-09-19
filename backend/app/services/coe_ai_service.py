@@ -17,7 +17,7 @@ COE_AI_MODEL = os.getenv("COE_AI_MODEL", "Qwen3.6-35B-A3B")
 
 logger = logging.getLogger("coe_ai_service")
 
-SYSTEM_PROMPT = """You are the explanation layer for EVIDENCE-X, a digital forensic investigation platform.
+SYSTEM_PROMPT = """You are the explanation layer for TruthLens, a digital forensic investigation platform.
 Use ONLY the supplied structured forensic findings.
 Do NOT invent evidence.
 Do NOT create unsupported numerical probabilities.
@@ -29,7 +29,7 @@ Do NOT claim legal admissibility or certainty."""
 class CoeAiService:
     """
     TCET CoE AI Gateway / Qwen3.6-35B-A3B Copilot Integration Service.
-    Acts exclusively as the explanation, summary, and narrative layer for EVIDENCE-X.
+    Acts exclusively as the explanation, summary, and narrative layer for TruthLens.
     """
     def __init__(self):
         self.base_url = COE_AI_BASE_URL

@@ -1,6 +1,6 @@
-# EVIDENCE-X — TruthLens: Complete Codex Context File
+# TruthLens: Complete Codex Context File
 
-> **Purpose:** This file gives a complete, last-minute-detail description of the EVIDENCE-X project so that Codex or any AI agent can read this single file and immediately understand the entire codebase, architecture, APIs, frontend components, state management, styling system, and current status — without needing to read any other file first.
+> **Purpose:** This file gives a complete, last-minute-detail description of the TruthLens project so that Codex or any AI agent can read this single file and immediately understand the entire codebase, architecture, APIs, frontend components, state management, styling system, and current status — without needing to read any other file first.
 
 ---
 
@@ -8,7 +8,7 @@
 
 | Field | Value |
 |---|---|
-| **Project Name** | EVIDENCE-X (frontend brand: **TruthLens**) |
+| **Project Name** | **TruthLens** |
 | **Hackathon** | Smart India Hackathon (SIH) 2024, Problem Statement **PS-27** |
 | **Domain** | AI-Powered Multi-Modal Digital Evidence Forensics & Verification |
 | **Legal Basis** | Section 65B, Indian Evidence Act — court-admissible reports |

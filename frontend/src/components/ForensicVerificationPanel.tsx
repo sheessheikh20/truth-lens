@@ -32,13 +32,13 @@ const VERIFICATION_STEPS: VerificationStep[] = [
     name: 'FFT Frequency Analysis',
     techLabel: '2D-FFT Power Spectrum Anomaly Detection',
     icon: 'equalizer',
-    description: 'Examines the frequency domain for artificial high-frequency suppression — a characteristic artifact of generative AI image synthesis.',
+    description: 'Examines the frequency domain for high-frequency suppression and other statistically unusual synthesis artifacts.',
     matchTypes: ['FREQUENCY_ANALYSIS', 'FFT'],
   },
   {
     id: 'ai_neural',
-    name: 'AI Neural Deepfake Detector',
-    techLabel: 'Vision Transformer Inference — ViT B/16',
+    name: 'Vision Transformer Deepfake Check',
+    techLabel: 'ViT Base 224 (B/16) — learned visual manipulation patterns',
     icon: 'psychology',
     description: 'Runs a fine-tuned Vision Transformer model to classify manipulation probability using learned deepfake patterns across 5M+ training samples.',
     matchTypes: ['AI_NEURAL_PREDICTION', 'AI_NEURAL', 'AI_DEEPFAKE'],
@@ -285,7 +285,7 @@ export const ForensicVerificationPanel: React.FC<ForensicVerificationPanelProps>
         <div className="grid grid-cols-2 gap-3 pt-1">
           <div className="neu-inset p-3.5 flex items-center justify-between">
             <div>
-              <div className="text-[10px] font-extrabold text-[#64748B] uppercase tracking-wide">AI Neural Score</div>
+              <div className="text-[10px] font-extrabold text-[#64748B] uppercase tracking-wide">ViT-B/16 Deepfake Signal</div>
               <div className="text-sm font-extrabold text-rose-600 font-mono-data mt-0.5">
                 {aiScore !== null && aiScore !== undefined ? `${(aiScore * 100).toFixed(1)}%` : 'N/A'}
               </div>

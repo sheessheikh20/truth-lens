@@ -30,7 +30,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
           <img src="/assets/truthlens-mark.svg" alt="TruthLens logo" className="mx-auto h-14 w-14" />
           <div>
             <h1 className="text-2xl font-extrabold text-[#0F172A] tracking-tight">TruthLens</h1>
-            <p className="text-xs text-[#64748B] font-medium mt-0.5">Digital Evidence Review Platform</p>
+            <p className="text-xs text-[#64748B] font-medium mt-0.5">Deepfake & Media Authenticity Checks</p>
           </div>
         </div>
 

@@ -217,8 +217,8 @@ class ForensicReportGenerator:
         # 9. Mandatory Disclaimer Box
         elements.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor("#cbd5e1"), spaceBefore=2, spaceAfter=4))
         disclaimer_text = (
-            "<b>FORENSIC DISCLAIMER:</b> EVIDENCE-X provides AI-assisted multi-modal forensic indicators and an investigative confidence assessment. "
-            "AI-generated results should not be treated as conclusive proof of authenticity or manipulation and should be corroborated "
+            "<b>FORENSIC DISCLAIMER:</b> TruthLens provides automated multi-modal forensic indicators and an investigative confidence assessment. "
+            "Results should not be treated as conclusive proof of authenticity or manipulation and should be corroborated "
             "using established digital evidence forensic procedures and expert review."
         )
         elements.append(Paragraph(disclaimer_text, ParagraphStyle('Disc', parent=body_style, fontSize=6.5, textColor=colors.HexColor("#475569"), leading=8.5)))

@@ -35,7 +35,7 @@ export const ForensicSentinel: React.FC<ForensicSentinelProps> = ({ className = 
           </div>
           {isExpanded && (
             <p className="mt-1 max-w-40 text-[10px] font-medium leading-relaxed text-[#475569]">
-              Interactive visual guide. Move to inspect; evidence analysis remains server-verified.
+              Interactive visual guide. Move to inspect; every media check is verified by the server.
             </p>
           )}
         </div>

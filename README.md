@@ -1,6 +1,6 @@
-# EVIDENCE-X
+# TruthLens
 
-### AI-Powered Deepfake Detection & Digital Evidence Verification Platform
+### Digital Evidence Forensics & Verification Platform
 **Smart India Hackathon Problem Statement PS-27 (KAVACH 2023)**
 
 > *"Verify. Analyze. Preserve. Trust the Evidence."*
@@ -9,7 +9,7 @@
 
 ## 🌟 Overview
 
-**EVIDENCE-X** is a complete, production-quality digital evidence forensic verification platform. It allows law enforcement officers and forensic cybercrime investigators to ingest images, videos, and audio files, preserve chain-of-custody via cryptographic SHA-256 digests, analyze content using a **2-Layer Detection Engine** (PyTorch AI + Forensic Physics Signals), group evidence into case dossiers, and generate court-admissible forensic PDF reports.
+**TruthLens** is a digital evidence forensic verification platform. It enables investigators to ingest images, videos, audio, and documents; preserve chain of custody with SHA-256 digests; review content through learned-signal and forensic-physics checks; organize case dossiers; and generate formal PDF reports.
 
 ---
 
@@ -22,7 +22,7 @@
 
 ### 2. Stack Components
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Recharts, Lucide React.
-- **Backend / AI API**: Python 3.11, FastAPI, Uvicorn, PyTorch, OpenCV, NumPy, SciPy, Librosa.
+- **Backend**: Python 3.11, FastAPI, Uvicorn, PyTorch, OpenCV, NumPy, SciPy, Librosa.
 - **Report Generator**: ReportLab PDF Engine.
 - **Storage**: Local filesystem storage with atomic JSON file persistence (`storage/results`, `storage/audit`, `storage/reports`). **Zero PostgreSQL or external database requirements.**
 
@@ -31,12 +31,12 @@
 ## 📁 Repository Structure
 
 ```text
-EVIDENCE-X/
+TruthLens/
 ├── frontend/             # React + Vite + TypeScript + Tailwind CSS Frontend
 ├── backend/              # FastAPI Python Backend & Forensic Analyzers
 ├── storage/              # Local Storage (evidence, results, reports, thumbnails, audit)
 ├── sample_data/          # Sample synthetic test media (Images, Audio)
-├── docs/                 # System Architecture, API, AI Pipeline & Demo Script docs
+├── docs/                 # System architecture, API, pipeline, and demo documentation
 └── README.md             # Main Project Guide
 ```
 
@@ -85,4 +85,4 @@ Open `http://localhost:5173` in your browser.
 ---
 
 ## 📜 Forensic Disclaimer
-> "EVIDENCE-X provides AI-assisted forensic indicators and an investigative confidence assessment. AI-generated results should not be treated as conclusive proof of authenticity or manipulation and should be corroborated using established digital evidence forensic procedures and expert review."
+> "TruthLens provides automated forensic indicators and an investigative confidence assessment. Results should not be treated as conclusive proof of authenticity or manipulation and should be corroborated using established digital evidence forensic procedures and expert review."

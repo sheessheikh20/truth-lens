@@ -74,7 +74,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#EBF4F9] text-[#0F172A] flex flex-col font-sans selection:bg-[#2563EB] selection:text-[#FFFFFF] overflow-x-hidden">
+    <div className="truthlens-workspace min-h-screen text-[#0F172A] flex flex-col font-sans selection:bg-[#2563EB] selection:text-[#FFFFFF] overflow-x-hidden">
       {/* Top Navbar */}
       <Navbar
         user={user}

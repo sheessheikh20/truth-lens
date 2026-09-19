@@ -6,7 +6,7 @@ export const DocsPage: React.FC = () => {
     <div className="p-6 max-w-5xl mx-auto space-y-6">
       <div className="glass-panel p-6 rounded-2xl border border-slate-800">
         <h2 className="text-xl font-bold text-white font-mono tracking-wide">SYSTEM ARCHITECTURE & METHODOLOGY</h2>
-        <p className="text-xs text-slate-400 mt-1">EVIDENCE-X | Smart India Hackathon PS-27: Deepfake Detection for Digital Evidence Verification</p>
+        <p className="text-xs text-slate-400 mt-1">TruthLens | Smart India Hackathon PS-27: Deepfake Detection for Digital Evidence Verification</p>
       </div>
 
       <div className="glass-panel p-6 rounded-2xl border border-slate-800 space-y-6 text-xs text-slate-300 leading-relaxed">
@@ -14,14 +14,14 @@ export const DocsPage: React.FC = () => {
         <div className="space-y-3">
           <div className="flex items-center space-x-2 text-sm font-bold text-cyan-400 font-mono">
             <Cpu className="w-5 h-5 text-cyan-400" />
-            <span>1. 2-Layer AI & Forensic Signal Detection Engine</span>
+            <span>1. 2-Layer Neural & Forensic Signal Detection Engine</span>
           </div>
           <p>
-            EVIDENCE-X combines high-level Neural Network deepfake feature classification with low-level digital image, video, and audio forensic physics signals:
+            TruthLens combines high-level Neural Network deepfake feature classification with low-level digital image, video, and audio forensic physics signals:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
             <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
-              <span className="font-bold text-white font-mono uppercase block text-[11px] text-cyan-400">Layer 1: PyTorch AI Engine</span>
+              <span className="font-bold text-white font-mono uppercase block text-[11px] text-cyan-400">Layer 1: Neural Signal Engine</span>
               <p className="text-[11px] text-slate-400">
                 Runs a PyTorch Convolutional Deepfake Classification Neural Network (ResNet/CNN architecture). Detects high-level facial synthesis artifacts, eye-blinking anomalies, and generative face swap boundaries.
               </p>
@@ -58,7 +58,7 @@ export const DocsPage: React.FC = () => {
             <span>FORENSIC VERDICT DISCLAIMER</span>
           </div>
           <p className="text-[11px] text-slate-400 italic leading-normal">
-            "EVIDENCE-X provides AI-assisted forensic indicators and an investigative confidence assessment. AI-generated results should not be treated as conclusive proof of authenticity or manipulation and should be corroborated using established digital evidence forensic procedures and expert review."
+            "TruthLens provides automated forensic indicators and an investigative confidence assessment. Results should not be treated as conclusive proof of authenticity or manipulation and should be corroborated using established digital evidence forensic procedures and expert review."
           </p>
         </div>
       </div>

@@ -12,7 +12,7 @@ const ANALYSIS_STEPS: AnalysisStep[] = [
   {
     id: 'upload',
     label: 'File Received',
-    subLabel: 'Uploading to secure evidence server...',
+    subLabel: 'Preparing media for authenticity checks...',
     icon: 'cloud_upload',
     durationMs: 1800,
   },
@@ -26,14 +26,14 @@ const ANALYSIS_STEPS: AnalysisStep[] = [
   {
     id: 'integrity',
     label: 'Integrity Verified',
-    subLabel: 'Hash sealed in tamper-evident chain of custody...',
+    subLabel: 'Comparing the file fingerprint for tampering...',
     icon: 'verified_user',
     durationMs: 1400,
   },
   {
     id: 'ai',
-    label: 'AI Neural Analysis',
-    subLabel: 'Vision Transformer inference — detecting deepfake patterns...',
+    label: 'Neural Pattern Analysis',
+    subLabel: 'Evaluating learned signals associated with media manipulation...',
     icon: 'psychology',
     durationMs: 2200,
   },
@@ -47,7 +47,7 @@ const ANALYSIS_STEPS: AnalysisStep[] = [
   {
     id: 'report',
     label: 'Report Generated',
-    subLabel: 'Court-admissible evidence report ready (Sec 65B IEA)',
+    subLabel: 'Media authenticity result is ready to inspect.',
     icon: 'task_alt',
     durationMs: 0,
   },
@@ -231,7 +231,7 @@ export const AnalysisProgressPopup: React.FC<AnalysisProgressPopupProps> = ({
           {analysisState === 'error' ? (
             <div className="space-y-3">
               <div className="rounded-2xl border border-rose-300 bg-rose-50 p-3 text-xs font-semibold text-rose-700">
-                {errorMessage || 'The evidence could not be uploaded or analyzed. No report was created.'}
+                {errorMessage || 'The media file could not be checked. No result was created.'}
               </div>
               <button onClick={onClose} className="w-full neu-button py-3.5 text-sm font-extrabold text-[#475569]">
                 Close and try again
@@ -243,7 +243,7 @@ export const AnalysisProgressPopup: React.FC<AnalysisProgressPopupProps> = ({
               className="w-full bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-extrabold text-sm py-3.5 rounded-2xl shadow-md transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2"
             >
               <span className="material-symbols-outlined text-lg">description</span>
-              <span>View Evidence Report</span>
+              <span>View authenticity result</span>
             </button>
           ) : (
             <div className="text-center text-[11px] text-[#64748B] font-medium pt-1">

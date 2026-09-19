@@ -92,13 +92,13 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
     return (
       <div className="neu-inset p-5 space-y-4">
         <div className="flex justify-between items-center text-xs font-bold text-[#475569]">
-          <span>EVIDENCE MEDIA PREVIEW</span>
+          <span>MEDIA PREVIEW</span>
           <span className="neu-pill px-3 py-1 text-[11px] text-[#2563EB]">{selectedFile.type || 'DOCUMENT'}</span>
         </div>
 
         {isImage && (
           <div className="flex justify-center">
-            <img src={filePreviewUrl} alt="Selected Evidence" className="max-h-72 rounded-2xl border border-white shadow-md object-contain" />
+            <img src={filePreviewUrl} alt="Selected media" className="max-h-72 rounded-2xl border border-white shadow-md object-contain" />
           </div>
         )}
 
@@ -149,10 +149,10 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
         <div>
           <div className="mb-2 flex items-center gap-2 text-[10px] font-extrabold tracking-[0.16em] text-[#2563EB]">
             <span className="material-symbols-outlined text-sm">shield</span>
-            SECURE EVIDENCE WORKSPACE
+            MEDIA AUTHENTICITY CHECK
           </div>
-          <h1 className="text-2xl font-extrabold tracking-tight text-[#0F172A]">Evidence Ingestion & Verification</h1>
-          <p className="text-sm text-[#475569] mt-0.5 font-medium">Upload audio, video, image, document, or archive files for digital forensic analysis.</p>
+          <h1 className="text-2xl font-extrabold tracking-tight text-[#0F172A]">Is this media authentic?</h1>
+          <p className="text-sm text-[#475569] mt-0.5 font-medium">Check an image, video, or audio file for manipulation, deepfake indicators, and tampering signals.</p>
         </div>
         <span className="neu-pill px-4 py-1.5 text-xs font-extrabold text-[#2563EB] shrink-0">SIH PS-27</span>
       </div>
@@ -176,6 +176,7 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
             <div className="neu-inset p-8 text-center relative cursor-pointer group transition-all border border-white/70 hover:border-blue-200/80">
               <input
                 type="file"
+                accept="image/*,video/*,audio/*"
                 onChange={handleFileChange}
                 className="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-20"
               />
@@ -190,7 +191,7 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
                   <div className="text-xs font-medium text-[#475569] mt-1">
                     {selectedFile
                       ? `${(selectedFile.size / 1024).toFixed(1)} KB — ${selectedFile.type || 'Unknown type'}`
-                      : 'Supports JPG, PNG, MP4, WAV, DOCX, XLSX, ZIP, TXT up to 500MB'}
+                      : 'Supports JPG, PNG, MP4, MOV, WAV, and MP3 up to 500MB'}
                   </div>
                 </div>
               </div>
@@ -198,9 +199,9 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
 
             <div className="grid grid-cols-3 gap-2 text-[10px] font-bold text-[#64748B]">
               {[
-                ['01', 'Verify format'],
-                ['02', 'Seal SHA-256'],
-                ['03', 'Run analysis'],
+                ['01', 'Verify media format'],
+                ['02', 'Check file integrity'],
+                ['03', 'Detect manipulation'],
               ].map(([number, label]) => (
                 <div key={number} className="rounded-xl border border-white/80 bg-white/35 px-3 py-2">
                   <span className="mr-1 font-mono-data text-[#2563EB]">{number}</span>{label}
@@ -218,7 +219,7 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
                 className="w-full bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:opacity-95 text-white font-extrabold text-sm py-4 rounded-2xl shadow-lg transition-all flex items-center justify-center gap-2"
               >
                 <span className="material-symbols-outlined text-xl">rocket_launch</span>
-                <span>Upload, Digest SHA-256 & Analyze Evidence</span>
+                <span>Check for deepfake or tampering</span>
               </button>
             )}
           </div>
@@ -227,7 +228,7 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
         {/* Right: Guidelines + Recent Evidence */}
         <div className="lg:col-span-5 space-y-6">
           <div className="neu-card p-6 space-y-4">
-            <h2 className="text-base font-extrabold text-[#0F172A] border-b border-slate-200/80 pb-3">Forensic Ingestion Guidelines</h2>
+            <h2 className="text-base font-extrabold text-[#0F172A] border-b border-slate-200/80 pb-3">What TruthLens checks</h2>
             <div className="space-y-3 text-xs text-[#475569]">
               <div className="neu-inset p-3.5 flex items-start gap-3">
                 <span className="material-symbols-outlined text-[#2563EB] text-xl shrink-0">verified</span>
@@ -240,23 +241,23 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
                 <span className="material-symbols-outlined text-[#059669] text-xl shrink-0">enhanced_encryption</span>
                 <div>
                   <div className="font-bold text-[#0F172A]">Cryptographic SHA-256 Digest</div>
-                  <div>An immutable SHA-256 fingerprint is calculated immediately upon disk upload.</div>
+                  <div>A SHA-256 fingerprint confirms whether the uploaded file changes after it is checked.</div>
                 </div>
               </div>
               <div className="neu-inset p-3.5 flex items-start gap-3">
                 <span className="material-symbols-outlined text-cyan-600 text-xl shrink-0">psychology</span>
                 <div>
-                  <div className="font-bold text-[#0F172A]">Multi-Modal Signal Checks</div>
-                  <div>Runs neural vision transformers, ELA physics, FFT, and C2PA provenance bindings.</div>
+                  <div className="font-bold text-[#0F172A]">Vision Transformer + Forensic Signals</div>
+                  <div>For images, ViT-B/16 examines learned deepfake patterns alongside ELA, FFT, metadata, face, and C2PA checks. If its local model is unavailable, the result states that clearly.</div>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="neu-card p-6 space-y-4">
-            <h2 className="text-base font-extrabold text-[#0F172A] border-b border-slate-200/80 pb-3">Recent Evidence Items</h2>
+            <h2 className="text-base font-extrabold text-[#0F172A] border-b border-slate-200/80 pb-3">Recent media checks</h2>
             {recentUploads.length === 0 ? (
-              <div className="text-xs text-[#475569]">No previous evidence uploaded.</div>
+              <div className="text-xs text-[#475569]">No media checks yet.</div>
             ) : (
               <div className="space-y-2.5">
                 {recentUploads.map((item) => (
