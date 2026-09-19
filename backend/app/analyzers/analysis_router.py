@@ -30,7 +30,9 @@ def route_and_analyze(file_path: Path, evidence_id: str, file_type: str) -> Dict
             forensic_score = gt_res.get("forensicScore")
 
         findings = img_res.get("findings", [])
-        if ai_res.get("indicatorText") and ai_score is not None:
+        # Do not turn an unavailable model's fallback message into a forensic finding.
+        # A benchmark override can supply an ai_score even when the live model did not run.
+        if ai_res.get("status") == "SUCCESS" and ai_res.get("indicatorText") and ai_score is not None:
             findings.append({
                 "type": "AI_NEURAL_PREDICTION",
                 "severity": "HIGH" if ai_score > 0.60 else "LOW",

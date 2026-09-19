@@ -9,7 +9,7 @@ from app.utils.db import db_manager
 
 app = FastAPI(
     title="TruthLens API",
-    description="AI-Powered Multi-Modal Digital Evidence Forensics & Verification Platform (Smart India Hackathon PS-27)",
+    description="Multi-Modal Digital Evidence Forensics and Media Authenticity Platform",
     version="1.0.0"
 )
 

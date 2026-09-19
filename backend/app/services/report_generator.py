@@ -66,7 +66,7 @@ class ForensicReportGenerator:
 
         # 1. Header
         elements.append(Paragraph("TruthLens | Digital Evidence Forensic Report", title_style))
-        elements.append(Paragraph("Smart India Hackathon (PS-27: Digital Evidence Verification Platform)", subtitle_style))
+        elements.append(Paragraph("Digital Evidence and Media Authenticity Verification Platform", subtitle_style))
         elements.append(HRFlowable(width="100%", thickness=1.5, color=c_accent, spaceBefore=0, spaceAfter=8))
 
         # 2. Key Evidence Details Table

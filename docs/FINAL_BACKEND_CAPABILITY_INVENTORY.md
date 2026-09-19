@@ -1,7 +1,7 @@
 # EVIDENCE-X | Final Backend Capability Inventory & Technical Audit
 
 **Project Title**: EVIDENCE-X — AI-Powered Multi-Modal Digital Evidence Forensic Verification Platform  
-**Problem Statement**: Smart India Hackathon PS-27 (KAVACH 2023) — Deepfake Detection for Digital Evidence Verification  
+**Scope**: Deepfake Detection for Digital Evidence Verification  
 **Inventory Date**: August 19, 2026  
 **Auditor**: Senior Software Architect & Forensic AI/ML Lead  
 
@@ -226,5 +226,5 @@ Generates downloadable `Forensic_Report_{evidence_id}.pdf` containing:
 | **TCET CoE Qwen Copilot** | **COMPLETE** | **KEEP** |
 | **ReportLab PDF Reports** | **COMPLETE** | **KEEP** |
 | **Zip-Slip & Security Sanitizers**| **COMPLETE**| **KEEP** |
-| **Native C2PA Signature Tool**| **UNAVAILABLE**| **ADD** (Post-SIH) |
-| **Neural Synthetic Speech Model**| **UNAVAILABLE**| **ADD** (Post-SIH) |
+| **Native C2PA Signature Tool**| **UNAVAILABLE**| **Future enhancement** |
+| **Neural Synthetic Speech Model**| **UNAVAILABLE**| **Future enhancement** |

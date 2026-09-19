@@ -2,7 +2,7 @@
 
 **Date**: August 19, 2026  
 **Platform**: EVIDENCE-X — AI-Powered Multi-Modal Digital Evidence Forensic Verification Platform  
-**Hackathon Problem Statement**: Smart India Hackathon PS-27 (KAVACH 2023)  
+**Scope**: Media authenticity verification  
 
 ---
 

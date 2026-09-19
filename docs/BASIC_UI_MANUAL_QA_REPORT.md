@@ -1,7 +1,7 @@
 # EVIDENCE-X — Basic UI Manual QA & Verification Report
 
 **Date**: August 19, 2026  
-**Investigator**: Senior Forensic Officer (SIH PS-27)  
+**Investigator**: Senior Forensic Officer  
 **Browser**: Chromium (Headless Playwright / Subagent Verified)  
 **Frontend URL**: `http://localhost:5173`  
 **Backend URL**: `http://127.0.0.1:8000`  

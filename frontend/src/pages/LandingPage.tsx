@@ -23,12 +23,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
   };
 
   return (
-    <div className="bg-[#EBF4F9] text-[#0F172A] min-h-screen font-sans relative overflow-hidden selection:bg-blue-600 selection:text-white">
-      <div className="truthlens-atmosphere" aria-hidden="true">
-        <div className="truthlens-lens-core" />
-        <div className="truthlens-lens-ring" />
-        <div className="truthlens-lens-spark" />
-      </div>
+    <div className="landing-legacy bg-[#EBF4F9] text-[#0F172A] min-h-screen font-sans relative overflow-hidden selection:bg-blue-600 selection:text-white">
+      <div className="absolute top-[8%] left-[6%] w-48 h-48 sphere-3d-white animate-orb-1 pointer-events-none z-0" />
+      <div className="absolute top-[5%] right-[8%] w-60 h-60 sphere-3d-white animate-orb-2 pointer-events-none z-0" />
+      <div className="absolute bottom-[10%] left-[4%] w-72 h-72 sphere-3d-white animate-orb-3 pointer-events-none z-0" />
+      <div className="absolute bottom-[15%] right-[10%] w-52 h-52 sphere-3d-white animate-orb-1 pointer-events-none z-0" />
 
       {/* Top Navbar */}
       <header className="w-full glass-panel sticky top-0 z-50 rounded-none border-x-0 border-t-0 bg-white/75 backdrop-blur-2xl border-b border-white/90 shadow-xs">
@@ -38,10 +37,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
             <span className="font-extrabold text-2xl tracking-tight text-[#0F172A]">TruthLens</span>
           </div>
 
-          <nav className="hidden md:flex items-center gap-8 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#475569]">
-            <a href="#features" className="hover:text-[#2563EB] transition-colors">Signals</a>
-            <a href="#workflow" className="hover:text-[#2563EB] transition-colors">Method</a>
-            <a href="#security" className="hover:text-[#2563EB] transition-colors">Integrity</a>
+          <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-[#475569]">
+            <a href="#features" className="hover:text-[#2563EB] transition-colors">Capabilities</a>
+            <a href="#workflow" className="hover:text-[#2563EB] transition-colors">Workflow</a>
+            <a href="#security" className="hover:text-[#2563EB] transition-colors">Chain of Custody</a>
           </nav>
 
           <button
@@ -58,10 +57,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
         <div className="lg:col-span-7 space-y-6 text-left">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 neu-pill text-xs font-bold text-[#2563EB] shadow-xs">
             <span className="w-2.5 h-2.5 rounded-full bg-[#2563EB] animate-pulse"></span>
-            <span>SIH PS-27 Media Authenticity Platform</span>
+            <span>Media Authenticity Platform</span>
           </div>
 
-          <h1 className="text-5xl sm:text-7xl font-extrabold text-[#0F172A] tracking-[-0.065em] leading-[0.94]">
+          <h1 className="text-4xl sm:text-6xl font-extrabold text-[#0F172A] tracking-tight leading-[1.15]">
             See what is <span className="shimmer-text-cyan">real.</span>
           </h1>
 
@@ -88,13 +87,12 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
 
         {/* CONTINUOUS 3D Floating Neumorphic + Glassmorphic Card Container */}
         <div
-          className="lg:col-span-5 relative perspective-1000 lg:pl-20"
+          className="lg:col-span-5 relative perspective-1000"
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
         >
-          <div className="truthlens-orbital-iris" aria-hidden="true" />
           <div
-            className={`glass-panel relative z-10 p-7 space-y-6 text-[#0F172A] transition-transform duration-300 ease-out border border-white ${
+            className={`glass-panel p-7 space-y-6 text-[#0F172A] transition-transform duration-300 ease-out border border-white ${
               !isHovered ? 'animate-3d-continuous' : ''
             }`}
             style={
@@ -273,7 +271,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartDemo, onLogin }
       {/* Footer */}
       <footer className="neu-card border-x-0 border-b-0 rounded-none bg-white/60 backdrop-blur-2xl py-8 text-center text-sm text-[#475569] space-y-2 relative z-10 border-t border-white">
         <div className="font-extrabold text-base text-[#0F172A]">TruthLens</div>
-        <div>Deepfake & media-tampering detection • Smart India Hackathon (SIH PS-27)</div>
+        <div>Deepfake and media-tampering detection</div>
       </footer>
     </div>
   );

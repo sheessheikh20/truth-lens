@@ -9,7 +9,7 @@
 | Field | Value |
 |---|---|
 | **Project Name** | **TruthLens** |
-| **Hackathon** | Smart India Hackathon (SIH) 2024, Problem Statement **PS-27** |
+| **Project Type** | Digital media authenticity and forensic verification platform |
 | **Domain** | AI-Powered Multi-Modal Digital Evidence Forensics & Verification |
 | **Legal Basis** | Section 65B, Indian Evidence Act — court-admissible reports |
 | **Team** | Investigators, Forensic Analysts, Law Enforcement |

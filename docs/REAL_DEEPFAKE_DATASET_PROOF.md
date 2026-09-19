@@ -1,7 +1,7 @@
 # EVIDENCE-X — Repository Sample Provenance & Audit Report
 
 **Audit Date**: August 19, 2026
-**Investigator**: Senior Forensic Officer (SIH PS-27)
+**Investigator**: Senior Forensic Officer
 
 ## 1. OFFICIAL DATASET & PROVENANCE STATUS
 

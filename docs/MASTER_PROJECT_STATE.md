@@ -1,7 +1,7 @@
 # EVIDENCE-X | Master Project State Audit & Single Source of Truth (Final Reconciled State)
 
 **Document Title**: Reconciled Master Project State & Backend Code Freeze  
-**Target Platform**: EVIDENCE-X Multi-Modal Forensic Verification Platform (SIH PS-27)  
+**Target Platform**: TruthLens Multi-Modal Forensic Verification Platform  
 **Freeze Date**: August 19, 2026  
 **Auditor**: Antigravity AI Assistant & Pair Programming Lead  
 
@@ -23,7 +23,7 @@ This document represents the **authoritative single source of truth** for the EV
 ## SECTION 1 — PROJECT IDENTITY & ACCURATE PITCH
 
 - **Project Name**: EVIDENCE-X
-- **Problem Statement**: Smart India Hackathon (SIH) PS-27 — Multi-Modal Digital Evidence Forensics & Verification System.
+- **Scope**: Multi-Modal Digital Evidence Forensics and Verification System.
 - **Authoritative System Description**:
   > *"EVIDENCE-X is a multi-modal digital evidence forensic verification platform that combines specialized AI indicators, deterministic forensic physical signals, cryptographic integrity verification, C2PA content credentials, and a tamper-evident chain of custody audit log into an integrated risk evaluation engine."*
 

@@ -1,6 +1,6 @@
 # EVIDENCE-X System Architecture
 
-EVIDENCE-X is a digital evidence forensic verification and deepfake detection platform designed for Smart India Hackathon PS-27 (KAVACH 2023).
+TruthLens is a digital evidence forensic verification and deepfake detection platform.
 
 ## 1. System Overview
 

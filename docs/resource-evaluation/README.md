@@ -1,7 +1,7 @@
 # EVIDENCE-X Multi-Modal AI & Forensic Resource Registry
 
 ## Overview
-This directory contains the systematic resource evaluation, AI model benchmark, and forensic tool selection reports for **EVIDENCE-X**, an AI-powered multi-modal digital evidence forensic verification platform built for Smart India Hackathon (**PS-27 / KAVACH 2023**).
+This directory contains systematic resource evaluation, model benchmark, and forensic tool selection reports for **TruthLens**, a multi-modal digital evidence forensic verification platform.
 
 ---
 

@@ -1,7 +1,7 @@
 # EVIDENCE-X — API Score Contract & Dummy-Score Audit Report
 
 **Date**: August 19, 2026  
-**Investigator**: Senior Forensic Officer (SIH PS-27)  
+**Investigator**: Senior Forensic Officer  
 **Status**: COMPLETE & VERIFIED
 
 ---

@@ -117,6 +117,29 @@
   border-radius: 26px;
 }
 
+/* Preserve the original soft-neumorphic landing treatment without changing app screens. */
+.landing-legacy .glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 16px 36px -10px rgba(148, 163, 184, 0.25);
+}
+
+.landing-legacy .neu-card {
+  background: #EBF4F9;
+  box-shadow: 12px 12px 24px #cbd9e4, -12px -12px 24px #ffffff;
+  border-color: rgba(255, 255, 255, 0.9);
+}
+
+.landing-legacy .neu-inset {
+  background: #EBF4F9;
+  box-shadow: inset 5px 5px 10px #cbd9e4, inset -5px -5px 10px #ffffff;
+}
+
+.landing-legacy .neu-button,
+.landing-legacy .neu-pill {
+  background: #EBF4F9;
+  box-shadow: 5px 5px 12px #cbd9e4, -5px -5px 12px #ffffff;
+}
+
 /* Smooth Progress Bar Fill Animation */
 @keyframes progressFill {
   0% { width: 0%; }

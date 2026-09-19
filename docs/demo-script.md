@@ -1,7 +1,7 @@
-# SIH Demonstration Script: EVIDENCE-X
+# TruthLens Demonstration Script
 
 ## 1. Introduction (30 Seconds)
-> "Respected Judges, we present **EVIDENCE-X** — an AI-Powered Deepfake Detection and Digital Evidence Forensic Verification Platform built for Smart India Hackathon PS-27 (KAVACH 2023)."
+> "We present **TruthLens** — a media authenticity platform for screening images, videos, and audio for manipulation, deepfake indicators, and tampering signals."
 
 ## 2. Ingestion & Preservation (1 Minute)
 1. Navigate to **Evidence Ingestion**.

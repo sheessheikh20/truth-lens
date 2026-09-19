@@ -34,7 +34,7 @@ def run_end_to_end_verification():
     case_data = {
         "caseId": case_id,
         "title": "Automated Multi-Modal Integration Test Dossier",
-        "description": "Verification dossier for Smart India Hackathon PS-27",
+        "description": "Verification dossier for media authenticity analysis",
         "investigator": "Senior Investigator Admin",
         "createdAt": datetime.utcnow().isoformat() + "Z",
         "status": "OPEN"

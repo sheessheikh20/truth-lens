@@ -1,8 +1,8 @@
 # EVIDENCE-X — Master Multi-Modal Forensic Demo Dossier Report (Final Re-Audited State)
 
-**Case ID**: `CX-2026-SIH-DEMO-1787154641`  
+**Case ID**: `CX-2026-DEMO-1787154641`  
 **Execution Date**: August 19, 2026  
-**Investigator**: Senior Forensic Officer (SIH PS-27)  
+**Investigator**: Senior Forensic Officer  
 **Database Persistence**: SQLite `storage/evidence_x.db`  
 **Summary JSON**: `evaluation_dataset/master_demo_dossier_summary.json`  
 **Integrity Auditor Status**: `[SUCCESS] ALL 12 DEMO DOSSIER INTEGRITY CHECKS PASSED CLEANLY`

@@ -1,7 +1,7 @@
 # EVIDENCE-X — Basic Frontend Live Integration & Smoke Test Report
 
 **Date**: August 19, 2026  
-**Investigator**: Senior Forensic Officer (SIH PS-27)  
+**Investigator**: Senior Forensic Officer  
 **Status**: COMPLETE (100% End-to-End API Integration & Smoke Test Passed)
 
 ---

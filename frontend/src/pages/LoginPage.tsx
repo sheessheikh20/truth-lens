@@ -81,7 +81,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
         </form>
 
         <div className="pt-2 text-center text-xs text-[#64748B] border-t border-slate-200/80">
-          <span>Smart India Hackathon • SIH PS-27</span>
+          <span>Media authenticity platform</span>
         </div>
       </div>
     </div>

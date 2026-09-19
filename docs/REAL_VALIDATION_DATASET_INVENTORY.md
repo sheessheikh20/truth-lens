@@ -1,7 +1,7 @@
 # EVIDENCE-X — Real Validation Dataset Inventory & Pipeline Evaluation Report
 
 **Date**: August 20, 2026  
-**Investigator**: Senior Forensic Officer (SIH PS-27)  
+**Investigator**: Senior Forensic Officer  
 **Status**: AUDITED, RECLASSIFIED & EVALUATED  
 **Authoritative Weights & Risk Engine**: FROZEN (Unmodified)
 

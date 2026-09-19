@@ -260,7 +260,7 @@ export const ForensicVerificationPanel: React.FC<ForensicVerificationPanelProps>
                 ) : result.status === 'UNAVAILABLE' ? (
                   <span>Required local model or C2PA validation runtime was unavailable; no result was inferred.</span>
                 ) : result.finding ? (
-                  <span>{result.finding.description}</span>
+                  <span>{(result.finding.description || '').includes('AI MODEL UNAVAILABLE') ? 'This detector was not included in the assessment.' : result.finding.description}</span>
                 ) : (
                   <span className="text-emerald-700 font-medium">No anomalies detected in this check.</span>
                 )}

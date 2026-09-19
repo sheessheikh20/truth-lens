@@ -1,6 +1,6 @@
 # Codex Prompt — TruthLens Project
 
-You are working on **TruthLens**, an AI-powered digital forensic evidence verification platform built for **Smart India Hackathon 2024 (PS-27)**. The full project context is in `CODEX_CONTEXT.md` at the project root — **read that file first before doing anything else.**
+You are working on **TruthLens**, a digital forensic media authenticity verification platform. The full project context is in `CODEX_CONTEXT.md` at the project root — **read that file first before doing anything else.**
 
 ---
 

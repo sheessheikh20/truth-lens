@@ -1,7 +1,7 @@
 # Master Multi-Modal Resource Selection & Registry Report
 
 ## Executive Summary
-This document defines the final **Multi-Modal Resource Selection Registry** for **EVIDENCE-X**, covering all 10 supported digital evidence categories for Smart India Hackathon (**PS-27 / KAVACH 2023**).
+This document defines the final **Multi-Modal Resource Selection Registry** for **TruthLens**, covering its supported digital evidence categories.
 
 Every evidence modality combines domain-specific forensic signal engines, metadata extraction, cryptographic SHA-256 integrity, and AI models where validated.
 

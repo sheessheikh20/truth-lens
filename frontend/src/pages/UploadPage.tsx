@@ -154,7 +154,7 @@ export const UploadPage: React.FC<UploadPageProps> = ({ onSelectEvidence }) => {
           <h1 className="text-2xl font-extrabold tracking-tight text-[#0F172A]">Is this media authentic?</h1>
           <p className="text-sm text-[#475569] mt-0.5 font-medium">Check an image, video, or audio file for manipulation, deepfake indicators, and tampering signals.</p>
         </div>
-        <span className="neu-pill px-4 py-1.5 text-xs font-extrabold text-[#2563EB] shrink-0">SIH PS-27</span>
+        <span className="neu-pill px-4 py-1.5 text-xs font-extrabold text-[#2563EB] shrink-0">MEDIA CHECK</span>
       </div>
 
       {error && (

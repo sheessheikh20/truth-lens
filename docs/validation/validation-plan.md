@@ -1,7 +1,7 @@
 # EVIDENCE-X | Forensic Validation & Verification Plan
 
 **Project**: EVIDENCE-X — Digital Evidence Forensic Verification Platform  
-**Problem Statement**: Smart India Hackathon PS-27 (KAVACH 2023)  
+**Scope**: Media authenticity verification  
 **Date**: August 19, 2026  
 
 ---

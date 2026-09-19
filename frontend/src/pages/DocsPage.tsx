@@ -6,7 +6,7 @@ export const DocsPage: React.FC = () => {
     <div className="p-6 max-w-5xl mx-auto space-y-6">
       <div className="glass-panel p-6 rounded-2xl border border-slate-800">
         <h2 className="text-xl font-bold text-white font-mono tracking-wide">SYSTEM ARCHITECTURE & METHODOLOGY</h2>
-        <p className="text-xs text-slate-400 mt-1">TruthLens | Smart India Hackathon PS-27: Deepfake Detection for Digital Evidence Verification</p>
+        <p className="text-xs text-slate-400 mt-1">TruthLens | Deepfake Detection and Media Authenticity Verification</p>
       </div>
 
       <div className="glass-panel p-6 rounded-2xl border border-slate-800 space-y-6 text-xs text-slate-300 leading-relaxed">

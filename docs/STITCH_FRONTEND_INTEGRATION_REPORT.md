@@ -1,7 +1,7 @@
 # EVIDENCE-X — Stitch Tactical UI Frontend Integration Report
 
 **Date**: August 20, 2026  
-**Investigator**: Senior Forensic Officer (SIH PS-27)  
+**Investigator**: Senior Forensic Officer  
 **Status**: OPERATIONAL & VERIFIED  
 
 ---

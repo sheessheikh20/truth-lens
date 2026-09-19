@@ -26,15 +26,15 @@ def run_master_demo_dossier():
     logger.info("EVIDENCE-X MASTER FORENSIC DEMO DOSSIER PACK GENERATOR (CHAIN-OF-CUSTODY)")
     logger.info("======================================================================")
     
-    case_id = f"CX-2026-SIH-DEMO-{int(time.time())}"
+    case_id = f"CX-2026-DEMO-{int(time.time())}"
     now_str = time.strftime("%Y-%m-%d %H:%M:%S")
     
     # Create Case record in SQLite
     db_manager.insert_case({
         "caseId": case_id,
-        "title": "SIH PS-27 Multi-Modal Forensic Evidence Dossier",
+        "title": "TruthLens Multi-Modal Forensic Evidence Dossier",
         "description": "Master demonstration dossier showcasing authentic, manipulated, security, provenance, and codec sensitivity test cases.",
-        "investigator": "Senior Forensic Officer (SIH PS-27)",
+        "investigator": "Senior Forensic Officer",
         "createdAt": now_str,
         "status": "OPEN"
     })
@@ -251,7 +251,7 @@ def run_master_demo_dossier():
         db_manager.insert_audit_event(
             evidence_id=ev_id,
             action="EVIDENCE_INGESTED",
-            actor="Senior Forensic Officer (SIH PS-27)",
+            actor="Senior Forensic Officer",
             status="SUCCESS",
             description=f"Ingestion SHA-256 Digest Stored: {stored_sha256[:16]}..."
         )
@@ -259,7 +259,7 @@ def run_master_demo_dossier():
         audit_event = db_manager.insert_audit_event(
             evidence_id=ev_id,
             action="INTEGRITY_VERIFIED_AGAINST_STORED_HASH",
-            actor="Senior Forensic Officer (SIH PS-27)",
+            actor="Senior Forensic Officer",
             status="SUCCESS" if integrity_verified else "COMPROMISED",
             description=f"Stored Hash ({stored_sha256[:16]}...) == Disk File Hash ({disk_file_sha256[:16]}...) | Risk: {overall_score}/100 ({risk_lvl})"
         )

@@ -1,7 +1,7 @@
 # TruthLens
 
 ### Digital Evidence Forensics & Verification Platform
-**Smart India Hackathon Problem Statement PS-27 (KAVACH 2023)**
+**Digital Evidence and Media Authenticity Verification**
 
 > *"Verify. Analyze. Preserve. Trust the Evidence."*
 
